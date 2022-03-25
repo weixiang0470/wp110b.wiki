@@ -8,11 +8,11 @@
 * Normally come in name/value pairs, like: name="value", example: href="www.exp.com" .
 
 ### **Some common attributes**
-* **href**- An attribute of <a> that specific the URL of a page.
-* **src**- An attribute of <img> that specific the image's source file.
+* **href**- An attribute of `<a>` that specific the URL of a page.
+* **src**- An attribute of `<img>` that specific the image's source file.
     - **Absolute URL**- Link to an image that is hosted on another website.
     - **Relative URL**- Link to an image that is hosted within the website.
-* **alt**- An attribute of <img> that specific an alternative text for an image if the image can't be displayed.
+* **alt**- An attribute of `<img>` that specific an alternative text for an image if the image can't be displayed.
 * **style**- An attribute to add style to an element, such as color, font, size, and more.
     - Change font size `style="font-size:50px"`
     - Change background color `style="background-color:blue;"`
