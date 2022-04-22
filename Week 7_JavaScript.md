@@ -9,7 +9,7 @@
     
 ### Some basic
 * `console.log(data)` to print "data"
-* `var x` mean x is public variable, without "var" is local variable
+* `var x` mean x is local variable, without "var" is global variable
 * In "for" loop, `continue` will skip the current state and continue loop, but `break` will break out of the loop
 
 #### String
