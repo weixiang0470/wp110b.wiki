@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function function1(){
+                document.getElementById("test6").innerText="Function_Tested";
+            }
+        </script>
+    </head>
+<body>
+<p id="test1">Test1 Before</p>
+<p id="test2">Test2 Before</p>
+<p id="test3">Test3 Before</p>
+<p id="test4" style="display:none">Test4 Before</p>
+<button onclick='document.getElementById("test1").innerHTML="Test1 After"'>Test1</button>
+<button onclick='document.getElementById("test2").style.color="red"'>Test2</button>
+<button onclick='document.getElementById("test3").style.display="none"'>Test3</button>
+<button onclick='document.getElementById("test4").style.display="block"'>Test4</button>
+<image id="test5" src="Images/image_before.png" style="width:100px"></image>
+<button onclick='document.getElementById("test5").src="Images/image_after.png"'>Test5</button>
+
+<p id="test6">Function_Before</p>
+<button onclick="function1()">test6</button>
+
+<!--Code in HTML-->
+<script src="JS_For_Note.js"></script>
+<p id="external_test">External JS test</p>
+<button onclick="exter_function()">External_Test</button>
+
+</body>
+</html> 
