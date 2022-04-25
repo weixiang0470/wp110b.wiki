@@ -34,7 +34,36 @@ _Before Click_
 _After Click_
 ![img_after](Images/image_after.png)
 
-## **Function**
+* `document.write()` allow you to replace all content with the content inside `()`. EX:
+```
+<h1>Head 1</h1>
+<p>Paragraph 1</p>
+<button onclick="document.write(1+1)">Replace by 2</button>
+```
+![write_test](Images/write1.png)
+
+* `window.alert(content)` allow you to show something in a small window. EX:
+```
+<button onclick="test()">Alert 2</button>
+<script>
+function test(){
+window.alert(1+1);
+}
+</script>
+```
+![alert_test](Images/alert1.png)
+
+* `console.log(content)` allow you to output in console for developer. EX:
+```
+<button onclick="console_test()">console Hi</button>
+<script>
+function console_test(){
+console.log("Hi");
+}
+```
+![console_test](Images/Console_test.png)
+
+### **Function**
 * We also can use function in HTML with JavaScript. EX:
 ```
 <script>
@@ -53,7 +82,7 @@ _Before_
 _After_
 
 ![function_tested](Images/function1_tested.png)
-
+### **External JS**
 * We can use external javascript file by using `src`. EX:
 ```
 <!--Code in HTML-->
@@ -76,3 +105,21 @@ _After_
 
 ![External_after](Images/External_after.png)
 
+### **JS Variables and operators**
+* In `let` you cannot redeclares the variables, but using `var` you can redeclares the variables.
+* `z=x*y` means z equals to x times y, but `z=x**y` means z equals to x power of y. EX: z=10*10, z is 100. But z=10**3, z is 1000
+* `==` is testing the value of both sides, but `===` is testing the value and the type of both sides/ EX:
+```
+var x=10;
+var y='10';
+if (x==y) console.log('2 Yes');
+else console.log('2 No');
+if (x===y) console.log('3 Yes');
+else console.log('3 No');
+```
+    - Will print out ` 2 Yes` and `3 No`
+
+* JS have 6 data types, which are object, number, string, bigint, function, boolean
+
+### **JS Strings**
+* Use blackslash `\` to turns special characters into string characters. EX: `\'` -> `'` , `\"` -> `"` , `\\` -> `\`

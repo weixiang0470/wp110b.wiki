@@ -9,7 +9,8 @@
     
 ### Some basic
 * `console.log(data)` to print "data"
-* `var x` mean x is local variable, without "var" is global variable
+* `var x` means x is local variable, without "var" is global variable
+* `const y=10` means y is equal to 10 and cannot change it
 * In "for" loop, `continue` will skip the current state and continue loop, but `break` will break out of the loop
 
 #### String
@@ -40,3 +41,38 @@ for (i of array)// will print out a,b,c
     - ```funtion add(x,y) { return x+y; }```
     - ```var add = function(x,y) {return x+y; }```
     - ``` var add = (x,y) => x+y```
+
+### **Extra**
+```
+class Ratio{
+    constructor(x,y){
+        this.x=x;
+        this.y=y;
+    }
+    tostring(){
+        return this.x +'/'+ this.y;
+    }
+    add(r){
+        this.x=this.x*r.y+r.x*this.y;
+        this.y= this.y*r.y;
+        return new Ratio(this.x,this.y);
+    }
+    sub(r){
+        this.x=this.x*r.y - r.x*this.y;
+        this.y=this.y*r.y;
+        return new Ratio(this.x,this.y);
+    }
+}
+```
+* At the `add(r)` the `return new Ratio(this.x,this.y);` will return a new class named `Ratio`, which is the class of the whole thing
+
+```
+let variable = 10;
+let x = '${variable} Test1';
+let y = `${variable} Test2`;
+console.log(x);
+console.log(y);
+```
+* `console.log(x);` will print out `${variable} Test1`, but `console.log(y)` will print out `10 Test2`
+* Because they are using different symbols, `''` and ``
+    - Everything inside the `''` symbol is string, but inside the `` symbol we can use "${}" and put variable  inside "{}" to insert an variable in it.
