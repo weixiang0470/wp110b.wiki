@@ -19,6 +19,8 @@
 * `string1.concat(string2)` add the string2 to string1
 * `string.charCodeAt(2)` the ASCII code of no.2 element in string
 * `string.slice(4)` cut the first 4 elements in the string
+* `string.slice(4,7)` take out the string from 4th element to 7th
+* `string.substr(2,5)` take out 5 lengths of the string from 2nd element
 * `string.charAt(4)` No.4 element in the string
 
 #### Array

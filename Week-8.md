@@ -121,5 +121,25 @@ else console.log('3 No');
 
 * JS have 6 data types, which are object, number, string, bigint, function, boolean
 
+_**`0.1+0.2==0.3` will return `false`, we can use `Math.abs(0.1+0.2-0.3)<0.00001` and it will return `true`**_
+
 ### **JS Strings**
 * Use blackslash `\` to turns special characters into string characters. EX: `\'` -> `'` , `\"` -> `"` , `\\` -> `\`
+* `string.replace("before","after")` will find out "before" and replace by "after" in the string
+* `string.split(",")` will split the string by `,` and turns into an array
+* We can use JS to write the HTML content like this:
+```
+<script>
+var head1 = "For Header";
+var note = ["note 1", "note 2", "note 3"];
+
+var html = `<h1>${head1}</h1><ul>`;
+
+for (var x of note) {
+  html += `<li>${x}</li>`;
+}
+html += `</ul>`;
+document.getElementById("demo").innerHTML = html;
+</script>
+```
+![JS_HTML_Content](Images/JS_HTML_Content.png)
