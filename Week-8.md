@@ -209,3 +209,4 @@ console.log(arr);
 </script>
 ```
 ![JS_Array3](Images/JS_Array3.PNG)
+* There are some array iteration methods that can operate on every single item in an array, like: `forEach()`,`map()`,`filter()`,`reduce()`,`reduceRight()`,`every()`,`some()`,`indexOf()`,`lastIndexOf()`,`find()`,`findIndex()`,`from()`,`keys()`,`entries()`,`includes()`, and more and more. For more details please visit [W3school_JS_Array_Reference](https://www.w3schools.com/jsref/jsref_obj_array.asp)
