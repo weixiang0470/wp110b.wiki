@@ -61,7 +61,7 @@ In this case, `toplink a` will apply to all the `a` element.
 ```
 * *the element will stay at the top-right corner even user scroll the page.*
 
-* `absolute` is use in the element of other position style element. For exmaple,
+    - `absolute` is use in the element of other position style element. For exmaple,
 ```
 p{
     position: fixed;
@@ -81,7 +81,7 @@ In HTML
 </p>
 ```
 * *this will make the `h3` element place at the bottom-left corner inside the `p` element.*
-* `sticky` is like adding sticky function to the element. We also need to add `top,bottom,left,right` for it.For exmaple,
+    - `sticky` is like adding sticky function to the element. We also need to add `top,bottom,left,right` for it.For exmaple,
     ```
     position: sticky;
     top: 0px;
