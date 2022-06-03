@@ -4,4 +4,4 @@ _**Every thing in this note was mainly done by myself, but I also use some onlin
 
 2. [W3school](https://www.w3schools.com/)
 
-3. Some references will put at the bottom of the page itself.
+3. Some references will put at the (bottom of)/(in) the page itself.
