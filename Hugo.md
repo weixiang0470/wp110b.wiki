@@ -1,7 +1,7 @@
 # **Hugo at Windows**
 ## **Step 1**
 * Watch [Hugo-Tutorial](https://gohugo.io/getting-started/installing)
-## **Step 2*
+## **Step 2**
 ```
 hugo new site quickstart
 cd quickstart/
@@ -11,7 +11,7 @@ echo theme = \"ananke\" >> config.toml
 hugo new posts/my-first-post.md
 ```
 * And now go to your `my-first-post.md` and edit your posts
-## *Step 3**
+## **Step 3**
 * Start server with 
 ```
 hugo server -D
